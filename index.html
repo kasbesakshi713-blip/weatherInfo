@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - हवामान अंदाज</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card">
+        <div class="search">
+            <input type="text" id="cityInput" placeholder="शहराचे नाव टाका (उदा. Mumbai)" spellcheck="false">
+            <button id="searchBtn">शोधा</button>
+        </div>
+
+        <div class="error" id="errorMsg">
+            <p>शहराचे नाव चुकीचे आहे!</p>
+        </div>
+
+        <div class="weather" id="weatherBox">
+            <h1 class="temp" id="temp">--°C</h1>
+            <h2 class="city" id="city">शहराचे नाव</h2>
+            
+            <div class="details">
+                <div class="col">
+                    <div>
+                        <p class="humidity" id="humidity">--%</p>
+                        <p>आद्रता (Humidity)</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div>
+                        <p class="wind" id="wind">-- km/h</p>
+                        <p>वाऱ्याचा वेग (Wind)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
